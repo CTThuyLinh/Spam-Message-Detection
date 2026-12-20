@@ -1,0 +1,10 @@
+Naive Bayes - tập test (776 mẫu), ngưỡng = 0.5
+
+              precision    recall  f1-score   support
+
+         Ham     0.9956    0.9941    0.9948       678
+        Spam     0.9596    0.9694    0.9645        98
+
+    accuracy                         0.9910       776
+   macro avg     0.9776    0.9817    0.9797       776
+weighted avg     0.9910    0.9910    0.9910       776

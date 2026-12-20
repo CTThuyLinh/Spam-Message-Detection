@@ -1,0 +1,28 @@
+{
+  "models": [
+    "Naive Bayes",
+    "SVM",
+    "BiLSTM",
+    "Transformer"
+  ],
+  "n_wrong_by_model": {
+    "Naive Bayes": 7,
+    "SVM": 12,
+    "BiLSTM": 13,
+    "Transformer": 10
+  },
+  "all_wrong": 2,
+  "any_wrong": 22,
+  "fn_by_model": {
+    "Naive Bayes": 3,
+    "SVM": 4,
+    "BiLSTM": 6,
+    "Transformer": 4
+  },
+  "fp_by_model": {
+    "Naive Bayes": 4,
+    "SVM": 8,
+    "BiLSTM": 7,
+    "Transformer": 6
+  }
+}

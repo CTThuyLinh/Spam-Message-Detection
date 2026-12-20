@@ -1,0 +1,2 @@
+Accuracy,Precision_Spam,Recall_Spam,F1_Spam,MCC,TP,FP,FN,TN,ROC_AUC,PR_AUC,Accuracy_clean,Precision_Spam_clean,Recall_Spam_clean,F1_Spam_clean,n_test,n_test_clean,Best_Validation_F1,Test_Loss,best_epoch,seed,preprocess,pos_weight_mode,train_time_s,n_params,infer_ms_per_msg,model_size_kb
+0.983247,0.929293,0.938776,0.93401,0.924432,92,7,6,671,0.984483,0.966986,0.982962,0.922222,0.932584,0.927374,776,763,0.941176,0.075131,5,42,shared,sqrt,96.63,1055105,2.62,4183.0

@@ -1,0 +1,126 @@
+{
+  "bootstrap_ci": {
+    "Naive Bayes": {
+      "Precision_Spam": [
+        0.9134615384615384,
+        0.990909090909091
+      ],
+      "Recall_Spam": [
+        0.9313725490196079,
+        1.0
+      ],
+      "F1_Spam": [
+        0.935483870967742,
+        0.9865530115959779
+      ],
+      "Accuracy": [
+        0.9832474226804123,
+        0.9961340206185567
+      ]
+    },
+    "SVM": {
+      "Precision_Spam": [
+        0.8648578265765766,
+        0.969395485466914
+      ],
+      "Recall_Spam": [
+        0.913968538430904,
+        0.9906542056074766
+      ],
+      "F1_Spam": [
+        0.8999999999999999,
+        0.9696969696969697
+      ],
+      "Accuracy": [
+        0.9754832474226804,
+        0.9922680412371134
+      ]
+    },
+    "BiLSTM": {
+      "Precision_Spam": [
+        0.875,
+        0.978021978021978
+      ],
+      "Recall_Spam": [
+        0.8837209302325582,
+        0.9800049504950494
+      ],
+      "F1_Spam": [
+        0.8938006025230653,
+        0.9673925682507583
+      ],
+      "Accuracy": [
+        0.9729381443298969,
+        0.9922680412371134
+      ]
+    },
+    "Transformer": {
+      "Precision_Spam": [
+        0.8888888888888888,
+        0.9807738095238094
+      ],
+      "Recall_Spam": [
+        0.9130434782608695,
+        0.9903891509433962
+      ],
+      "F1_Spam": [
+        0.9136994826239749,
+        0.9782608695652174
+      ],
+      "Accuracy": [
+        0.9780927835051546,
+        0.9948453608247423
+      ]
+    }
+  },
+  "mcnemar": [
+    {
+      "model_a": "Naive Bayes",
+      "model_b": "SVM",
+      "a_only_correct": 7,
+      "b_only_correct": 2,
+      "p_value": 0.1796875
+    },
+    {
+      "model_a": "Naive Bayes",
+      "model_b": "BiLSTM",
+      "a_only_correct": 10,
+      "b_only_correct": 4,
+      "p_value": 0.1795654296875
+    },
+    {
+      "model_a": "Naive Bayes",
+      "model_b": "Transformer",
+      "a_only_correct": 8,
+      "b_only_correct": 5,
+      "p_value": 0.5810546875
+    },
+    {
+      "model_a": "SVM",
+      "model_b": "BiLSTM",
+      "a_only_correct": 6,
+      "b_only_correct": 5,
+      "p_value": 1.0
+    },
+    {
+      "model_a": "SVM",
+      "model_b": "Transformer",
+      "a_only_correct": 4,
+      "b_only_correct": 6,
+      "p_value": 0.75390625
+    },
+    {
+      "model_a": "BiLSTM",
+      "model_b": "Transformer",
+      "a_only_correct": 2,
+      "b_only_correct": 5,
+      "p_value": 0.453125
+    }
+  ],
+  "ci_source": {
+    "Naive Bayes": "predictions",
+    "SVM": "predictions",
+    "BiLSTM": "predictions",
+    "Transformer": "predictions"
+  }
+}

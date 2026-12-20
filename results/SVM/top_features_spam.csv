@@ -1,0 +1,26 @@
+term,weight,direction
+phonetoken,3.4436,spam
+urltoken,3.1057,spam
+moneytoken,2.9437,spam
+txt,2.11,spam
+text,1.9733,spam
+free,1.9633,spam
+call phonetoken,1.77,spam
+reply,1.7654,spam
+call,1.6033,spam
+2,1.5362,spam
+stop,1.522,spam
+mobile,1.4614,spam
+to,1.4205,spam
+150p,1.3154,spam
+!,1.2867,spam
+service,1.2779,spam
+your,1.2187,spam
+chat,1.1702,spam
+tones,1.0803,spam
+18,1.0612,spam
+claim,1.0404,spam
+ringtone,1.0303,spam
+now !,1.0054,spam
+sms,0.9637,spam
+your mobile,0.958,spam

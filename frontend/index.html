@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMS Spam Detection</title>
+
+    <!-- Kết nối file CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Thanh điều hướng -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                SMS Detection
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Phát hiện Spam</a></li>
+                <li><a href="compare.html">So sánh mô hình</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Nội dung chính -->
+    <main>
+
+        <!-- Tiêu đề -->
+        <section class="hero">
+            <h1>Phát hiện tin nhắn rác</h1>
+            <p>
+                Sử dụng trí tuệ nhân tạo để phân loại
+                tin nhắn Spam và Ham một cách nhanh chóng.
+            </p>
+        </section>
+
+        <!-- Khu vực nhập tin nhắn -->
+        <section class="detection-box">
+
+            <h2>Kiểm tra tin nhắn</h2>
+
+            <p class="note">
+                Lưu ý: các mô hình được huấn luyện trên tin nhắn SMS <strong>tiếng Anh</strong>
+                (bộ dữ liệu UCI SMS Spam), nên chưa hỗ trợ tin nhắn tiếng Việt.
+            </p>
+
+            <label for="message">
+                Nhập nội dung tin nhắn của bạn:
+            </label>
+
+            <textarea
+                id="message"
+                maxlength="2000"
+                placeholder="Nhập nội dung tin nhắn (tiếng Anh) tại đây..."
+            ></textarea>
+
+            <!-- Tin nhắn mẫu -->
+            <div class="samples">
+                <span>Thử nhanh:</span>
+                <button type="button" class="sample-btn" data-text="WINNER!! You have won a 1000 prize. Call 09061701461 now to claim.">Tin spam mẫu</button>
+                <button type="button" class="sample-btn" data-text="Hey, are we still meeting for lunch tomorrow?">Tin thường mẫu</button>
+            </div>
+
+            <!-- Chế độ -->
+            <label>Chế độ phân loại:</label>
+            <div class="mode-switch">
+                <label><input type="radio" name="mode" value="single" checked> Một mô hình</label>
+                <label><input type="radio" name="mode" value="all"> So sánh cả 4 mô hình</label>
+            </div>
+
+            <!-- Chọn mô hình -->
+            <div id="model-picker">
+                <label for="model">
+                    Chọn mô hình phân loại:
+                </label>
+
+                <select id="model">
+                    <option value="naive_bayes">Naive Bayes</option>
+                    <option value="svm">SVM</option>
+                    <option value="bilstm">BiLSTM</option>
+                    <option value="transformer">Transformer</option>
+                </select>
+            </div>
+
+            <button id="predict-btn">
+                Phân loại tin nhắn
+            </button>
+
+            <!-- Khu vực hiển thị kết quả -->
+            <div id="result">
+                Kết quả phân loại sẽ hiển thị tại đây.
+            </div>
+
+            <!-- Kết quả của cả 4 mô hình -->
+            <div id="all-results" class="all-results" hidden></div>
+
+        </section>
+
+    </main>
+
+    <!-- Chân trang -->
+    <footer>
+        <p>SMS Spam Detection - AI Project</p>
+    </footer>
+
+    <!-- Kết nối file JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

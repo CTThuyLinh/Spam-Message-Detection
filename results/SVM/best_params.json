@@ -1,0 +1,8 @@
+{
+  "ngram": [
+    1,
+    2
+  ],
+  "C": 0.5,
+  "class_weight": "balanced"
+}

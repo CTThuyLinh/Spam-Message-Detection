@@ -1,0 +1,10 @@
+Transformer - tập test (776 mẫu), ngưỡng = 0.5
+
+              precision    recall  f1-score   support
+
+         Ham     0.9941    0.9912    0.9926       678
+        Spam     0.9400    0.9592    0.9495        98
+
+    accuracy                         0.9871       776
+   macro avg     0.9670    0.9752    0.9711       776
+weighted avg     0.9873    0.9871    0.9872       776

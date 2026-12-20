@@ -1,0 +1,10 @@
+SVM - tập test (776 mẫu), ngưỡng = 0.5
+
+              precision    recall  f1-score   support
+
+         Ham     0.9941    0.9882    0.9911       678
+        Spam     0.9216    0.9592    0.9400        98
+
+    accuracy                         0.9845       776
+   macro avg     0.9578    0.9737    0.9656       776
+weighted avg     0.9849    0.9845    0.9847       776

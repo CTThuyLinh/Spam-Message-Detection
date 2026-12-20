@@ -1,0 +1,485 @@
+
+/* 1. Thiết lập chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+}
+
+/* 2. Thanh điều hướng */
+header {
+    background-color: white;
+    padding: 18px 60px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+/* 3. Nội dung chính */
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 60px auto;
+}
+
+/* 4. Tiêu đề */
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* 5. Khu vực nhập tin nhắn */
+.detection-box {
+    background-color: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.detection-box h2 {
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+.detection-box label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.detection-box textarea {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+}
+
+.detection-box textarea:focus {
+    border-color: #2563eb;
+}
+
+/* 6. Nút phân loại */
+.detection-box button {
+    display: block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.detection-box button:hover {
+    background-color: #1d4ed8;
+}
+
+/* 7. Kết quả */
+#result {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #f1f5f9;
+    border-radius: 8px;
+    color: #475569;
+}
+
+/* 8. Chân trang */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Kết quả phân loại */
+#result {
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* Kết quả Spam */
+#result.spam {
+    background-color: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    font-weight: bold;
+}
+
+/* Kết quả Ham */
+#result.ham {
+    background-color: #f0fdf4;
+    color: #16a34a;
+    border: 1px solid #bbf7d0;
+    font-weight: bold;
+}
+
+/* Thông báo lỗi */
+#result.error {
+    background-color: #fff7ed;
+    color: #ea580c;
+    border: 1px solid #fed7aa;
+}
+
+/* ============================= */
+/* TRANG SO SÁNH MÔ HÌNH */
+/* ============================= */
+
+/* Khu vực danh sách mô hình */
+.model-section {
+    margin-bottom: 45px;
+}
+
+.model-section h2,
+.comparison-section h2 {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+/* Bố cục 4 thẻ mô hình */
+.model-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Từng thẻ mô hình */
+.model-card {
+    background-color: white;
+    padding: 25px 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.model-card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.model-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Khu vực bảng so sánh */
+.comparison-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.note {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Bảng kết quả */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #eff6ff;
+    color: #1e40af;
+    font-weight: bold;
+}
+
+td {
+    color: #475569;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Điều chỉnh cho màn hình nhỏ */
+@media (max-width: 768px) {
+    .model-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 18px 20px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .comparison-section {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+@media (max-width: 480px) {
+    .model-list {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+}
+
+/* Khu vực biểu đồ */
+.chart-section {
+    background-color: white;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.chart-section h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+/* Khung chờ biểu đồ */
+.chart-placeholder {
+    height: 300px;
+    background-color: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #64748b;
+}
+
+/* ============================= */
+/* BIỂU ĐỒ SO SÁNH */
+/* ============================= */
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+}
+
+/* Bảng có thể cuộn trên màn hình nhỏ */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Phần nhận xét */
+.conclusion-section {
+    margin-top: 35px;
+}
+
+.conclusion-item {
+    padding: 18px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.conclusion-item:last-child {
+    border-bottom: none;
+}
+
+.conclusion-item h3 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.conclusion-item p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* Responsive biểu đồ */
+@media (max-width: 768px) {
+    .chart-container {
+        height: 350px;
+    }
+}
+
+/* ============================= */
+/* NÂNG CẤP: CHẾ ĐỘ SO SÁNH, GIẢI THÍCH, CẢNH BÁO */
+/* ============================= */
+
+.detection-box .note { margin-bottom: 18px; }
+
+.samples {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0 22px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.detection-box .sample-btn {
+    display: inline-block;
+    margin: 0;
+    padding: 6px 12px;
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+    font-size: 13px;
+}
+
+.detection-box .sample-btn:hover { background-color: #dbeafe; }
+
+.mode-switch {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.detection-box .mode-switch label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    font-weight: normal;
+}
+
+#model-picker select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#result .meta { font-weight: normal; font-size: 14px; margin-top: 6px; color: #475569; }
+
+.terms { margin-top: 10px; font-weight: normal; font-size: 13px; text-align: left; }
+.terms-spam { color: #b91c1c; }
+.terms-ham { color: #15803d; }
+
+.all-results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.all-results[hidden] { display: none; }
+
+.result-card {
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+}
+
+.result-card h3 { color: #1e293b; margin-bottom: 8px; font-size: 16px; }
+.result-card .verdict { font-weight: bold; font-size: 18px; }
+.result-card .meta { font-size: 13px; color: #64748b; margin-top: 4px; }
+.result-card.spam { background: #fef2f2; border-color: #fecaca; }
+.result-card.spam .verdict { color: #dc2626; }
+.result-card.ham { background: #f0fdf4; border-color: #bbf7d0; }
+.result-card.ham .verdict { color: #16a34a; }
+.result-card.unavailable { background: #fff7ed; border-color: #fed7aa; }
+
+/* Trang so sánh */
+.warning-box {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    color: #9a3412;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    background: #dcfce7;
+    color: #166534;
+}
+
+.badge.legacy { background: #ffedd5; color: #9a3412; }
+
+td small { display: block; color: #94a3b8; font-size: 12px; margin-top: 2px; }
+
+.chart-section .note, .comparison-section .note { line-height: 1.6; }
+
+.second-table { margin-top: 30px; }
+
+@media (max-width: 600px) {
+    .all-results { grid-template-columns: 1fr; }
+}

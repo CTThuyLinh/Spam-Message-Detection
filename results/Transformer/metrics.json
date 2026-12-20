@@ -1,0 +1,32 @@
+{
+  "accuracy": 0.9871134020618557,
+  "precision": 0.94,
+  "recall": 0.9591836734693877,
+  "f1": 0.9494949494949495,
+  "roc_auc": 0.9902925772078742,
+  "test_loss": 0.13370610367120517,
+  "TP": 94,
+  "FP": 6,
+  "FN": 4,
+  "TN": 672,
+  "best_epoch": 11,
+  "n_train": 3618,
+  "n_val": 775,
+  "n_test": 776,
+  "vocab_size": 3089,
+  "config": {
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 256,
+    "dropout": 0.2,
+    "max_len": 64
+  },
+  "seed": 42,
+  "pos_weight_mode": "sqrt",
+  "train_time_s": 156.52,
+  "n_params": 668673,
+  "model_size_kb": 2932.7,
+  "pr_auc": 0.9793083285361657,
+  "infer_ms_per_msg": 1.213
+}

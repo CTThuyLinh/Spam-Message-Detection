@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So sánh mô hình - SMS Detection</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Thanh điều hướng -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">SMS Detection</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Phát hiện Spam</a></li>
+                <li><a href="compare.html">So sánh mô hình</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Tiêu đề -->
+        <section class="hero">
+            <h1>So sánh các mô hình</h1>
+            <p>
+                Đánh giá hiệu quả của các phương pháp
+                Machine Learning và Deep Learning.
+            </p>
+        </section>
+
+        <!-- Danh sách mô hình -->
+        <section class="model-section">
+
+            <h2>Các mô hình được sử dụng</h2>
+
+            <div class="model-list">
+                <div class="model-card"><h3>Naive Bayes</h3><p>Machine Learning</p></div>
+                <div class="model-card"><h3>SVM</h3><p>Machine Learning</p></div>
+                <div class="model-card"><h3>BiLSTM</h3><p>Deep Learning</p></div>
+                <div class="model-card"><h3>Transformer</h3><p>Deep Learning</p></div>
+            </div>
+        </section>
+
+        <!-- Cảnh báo (tự sinh từ dữ liệu) -->
+        <div id="warnings"></div>
+
+        <!-- Bảng kết quả -->
+        <section class="comparison-section">
+
+            <h2>Bảng đánh giá hiệu quả</h2>
+
+            <p class="note" id="table-note">Đang tải kết quả...</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mô hình</th>
+                            <th>Accuracy</th>
+                            <th>Precision</th>
+                            <th>Recall</th>
+                            <th>F1-score<small>(khoảng tin cậy 95%)</small></th>
+                            <th>ROC-AUC</th>
+                            <th>PR-AUC</th>
+                        </tr>
+                    </thead>
+                    <tbody id="metrics-body"></tbody>
+                </table>
+            </div>
+
+            <h2 class="second-table">Chi phí tính toán và độ ổn định</h2>
+            <p class="note">Thời gian dự đoán đo trên CPU, mỗi lần 1 tin nhắn.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mô hình</th>
+                            <th>Thời gian huấn luyện</th>
+                            <th>Dự đoán / tin</th>
+                            <th>Kích thước file</th>
+                            <th>F1 trên "test sạch"</th>
+                            <th>Độ ổn định (CV hoặc nhiều seed)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cost-body"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Biểu đồ so sánh -->
+        <section class="chart-section">
+
+            <h2>Biểu đồ so sánh hiệu quả mô hình</h2>
+
+            <p class="note">
+                So sánh Accuracy, Precision, Recall và F1-score
+                của bốn mô hình trên tập Test.
+            </p>
+
+            <div class="chart-container">
+                <canvas id="modelChart"></canvas>
+            </div>
+
+        </section>
+
+        <!-- Nhận xét (tự sinh từ số liệu) -->
+        <section class="comparison-section conclusion-section">
+
+            <h2>Nhận xét kết quả</h2>
+            <div id="conclusions"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SMS Spam Detection - AI Project</p>
+    </footer>
+
+    <!-- Số liệu do src/analysis/build_summary.py sinh ra -->
+    <script src="js/summary_data.js"></script>
+
+    <!-- Thư viện Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/compare.js"></script>
+
+</body>
+</html>

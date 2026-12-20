@@ -1,0 +1,23 @@
+message,label,near_dup_train,pred_Naive Bayes,p_spam_Naive Bayes,pred_SVM,p_spam_SVM,pred_BiLSTM,p_spam_BiLSTM,pred_Transformer,p_spam_Transformer,n_models_wrong
+Money i have won wining number 946 wot do i do next,spam,False,ham,0.146738,ham,0.001414,ham,0.000437,ham,1e-06,4
+Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r,spam,False,ham,0.018023,ham,0.006275,ham,0.00317,ham,2e-06,4
+ringtoneking 84484,spam,False,spam,0.5,ham,0.008102,ham,0.180551,ham,3e-06,3
+"Funny fact Nobody teaches volcanoes 2 erupt, tsunamis 2 arise, hurricanes 2 sway aroundn no 1 teaches hw 2 choose a wife Natural disasters just happens",ham,False,ham,0.347879,spam,0.697163,spam,0.995518,spam,0.999999,3
+Hi! You just spoke to MANEESHA V. We'd like to know if you were satisfied with the experience. Reply Toll Free with Yes or No.,ham,False,ham,0.06112,spam,0.815113,spam,0.997198,spam,0.999999,3
+Hmm...Bad news...Hype park plaza $700 studio taken...Only left 2 bedrm-$900...,ham,False,ham,0.164915,spam,0.848237,spam,0.709567,spam,0.99998,3
+"Hey...Great deal...Farm tour 9am to 5pm $95/pax, $50 deposit by 16 May",ham,False,spam,0.795609,spam,0.92594,spam,0.974112,ham,0.277994,3
+Bought one ringtone and now getting texts costing 3 pound offering more tones etc,spam,False,spam,0.96947,spam,0.674757,ham,0.073304,ham,0.021486,2
+"Oh my god! I've found your number again! I'm so glad, text me back xafter this msgs cst std ntwk chg å£1.50",spam,False,ham,0.052471,ham,0.244641,spam,0.546354,spam,0.79792,2
+Host-based IDPS for linux systems.,ham,False,spam,0.524644,spam,0.752603,ham,0.018291,ham,5e-06,2
+"Do you know why god created gap between your fingers..? So that, One who is made for you comes &amp; fills those gaps by holding your hand with LOVE..!",ham,False,ham,0.004586,ham,0.069166,spam,0.90887,spam,0.999187,2
+Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner,spam,False,spam,0.870983,spam,0.551622,ham,0.012249,spam,0.999973,1
+"We spend our days waiting for the ideal path to appear in front of us.. But what we forget is.. \paths are made by walking.. not by waiting..\"" Goodnight!""",ham,False,ham,0.020491,ham,0.129564,ham,0.118016,spam,0.999943,1
+K:)eng rocking in ashes:),ham,False,spam,0.628826,ham,0.002515,ham,0.001881,ham,1e-06,1
+"\NONE!NOWHERE IKNO DOESDISCOUNT!SHITINNIT\""""",ham,False,ham,0.327478,spam,0.703376,ham,0.057853,ham,0.007564,1
+I only haf msn. It's yijue@hotmail.com,ham,False,ham,0.497751,spam,0.882946,ham,0.000775,ham,2.2e-05,1
+Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo,spam,False,spam,0.899062,spam,0.823625,ham,0.4515,spam,0.999988,1
+Yes but can we meet in town cos will go to gep and then home. You could text at bus stop. And don't worry we'll have finished by march ‰Û_ ish!,ham,False,ham,0.001496,ham,0.036412,spam,0.921685,ham,0.000111,1
+"Hi Jon, Pete here, Ive bin 2 Spain recently & hav sum dinero left, Bill said u or ur åÔrents mayb interested in it, I hav 12,000pes, so around å£48, tb, James.",ham,False,ham,0.022032,ham,0.123438,ham,0.21795,spam,0.984945,1
+YO YO YO BYATCH WHASSUP?,ham,False,spam,0.570047,ham,0.027668,ham,0.233586,ham,1e-06,1
+Your bill at 3 is å£33.65 so thats not bad!,ham,False,ham,0.155679,spam,0.522203,ham,0.015117,ham,5e-06,1
+"K.. I yan jiu liao... Sat we can go 4 bugis vill one frm 10 to 3 den hop to parco 4 nb. Sun can go cine frm 1030 to 2, den hop to orc mrt 4 hip hop at 4...",ham,False,ham,0.000841,ham,0.017924,spam,0.848178,ham,1e-06,1

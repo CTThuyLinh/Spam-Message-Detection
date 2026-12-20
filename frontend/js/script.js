@@ -228,17 +228,26 @@ function showAll(data) {
     }
 
     // Hiển thị kết quả theo số phiếu
-    result.className = spamVotes * 2 > okModels ? "spam" : "ham";
+    // Hiển thị kết quả theo số phiếu
+    const isMajoritySpam = spamVotes * 2 > okModels;
+    const hamVotes = okModels - spamVotes;
 
-    result.textContent =
-        "Kết quả: " + spamVotes + "/" + okModels +
-        " mô hình cho rằng đây là SPAM." +
-        (spamVotes > 0 && spamVotes < okModels
-            ? " (Các mô hình không thống nhất)"
-            : "") +
-        (okModels < 4
-            ? " Lưu ý: Có " + (4 - okModels) + " mô hình không chạy được."
-            : "");
+    result.className = isMajoritySpam ? "spam" : "ham";
+
+    let summary;
+    if (spamVotes === 0) {
+        summary = `Kết quả: ${okModels}/${okModels} mô hình cho rằng đây là HAM.`;
+    } else if (hamVotes === 0) {
+        summary = `Kết quả: ${okModels}/${okModels} mô hình cho rằng đây là SPAM.`;
+    } else {
+        summary = `Kết quả: ${spamVotes}/${okModels} mô hình cho rằng đây là SPAM (không thống nhất).`;
+    }
+
+    if (okModels < 4) {
+        summary += ` Lưu ý: Có ${4 - okModels} mô hình không chạy được.`;
+    }
+
+    result.textContent = summary;
 }
 
 // 10. Chuyển đổi chế độ phân loại
